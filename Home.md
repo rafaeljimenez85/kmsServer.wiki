@@ -1,6 +1,8 @@
 Welcome to the Wiki of installation and configuration of KMS-Server!
 
+Wiki´ nstructions
 Wiki\` nstructions
+Wiki' nstructions
 
 ## Index
 
