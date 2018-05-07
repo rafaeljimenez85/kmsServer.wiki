@@ -2,9 +2,9 @@ Welcome to the Wiki of installation and configuration of KMS-Server!
 
 ## Index
 
-[1. Introducción](https://github.com/rafaeljimenez85/kmsServer/wiki/1.-Introducci%C3%B3n#1-introduction-eng)
-[2. Understanding KMS](https://github.com/rafaeljimenez85/kmsServer/wiki/2.-Entendiendo-KMS)
-    [2.1. Minimum Computer Requirements](https://github.com/rafaeljimenez85/kmsServer/wiki/2.-Entendiendo-KMS#21-minimum-computer-requirements)  
+[1. Introducción](https://github.com/rafaeljimenez85/kmsServer/wiki/1.-Introducci%C3%B3n#1-introduction-eng)  
+[2. Understanding KMS](https://github.com/rafaeljimenez85/kmsServer/wiki/2.-Entendiendo-KMS)  
+        [2.1. Minimum Computer Requirements](https://github.com/rafaeljimenez85/kmsServer/wiki/2.-Entendiendo-KMS#21-minimum-computer-requirements)  
     [2.2. KMS Activation Thresholds](https://github.com/rafaeljimenez85/kmsServer/wiki/2.-Entendiendo-KMS#22-kms-activation-thresholds)  
     [2.3. Activation Count Cache](https://github.com/rafaeljimenez85/kmsServer/wiki/2.-Entendiendo-KMS#23-activation-count-cache)  
     [2.4. How KMS Works](https://github.com/rafaeljimenez85/kmsServer/wiki/2.-Entendiendo-KMS#24-how-kms-works)  
@@ -25,8 +25,8 @@ Bienvenido a la Wiki de instalacion y configuracion de KMS-Server!
 
 ## Indice
 
-[1. Introducción](https://github.com/rafaeljimenez85/kmsServer/wiki/1.-Introducci%C3%B3n#1-introducci%C3%B3n-esp)
-[2. Entendiendo KMS](https://github.com/rafaeljimenez85/kmsServer/wiki/2.-Entendiendo-KMS#2-entendiendo-kms)
+[1. Introducción](https://github.com/rafaeljimenez85/kmsServer/wiki/1.-Introducci%C3%B3n#1-introducci%C3%B3n-esp)  
+[2. Entendiendo KMS](https://github.com/rafaeljimenez85/kmsServer/wiki/2.-Entendiendo-KMS#2-entendiendo-kms)  
     [2.1. Requisitos mínimos del equipo](https://github.com/rafaeljimenez85/kmsServer/wiki/2.-Entendiendo-KMS#21-requisitos-m%C3%ADnimos-del-equipo)  
     [2.2. Umbrales de activación KMS](https://github.com/rafaeljimenez85/kmsServer/wiki/2.-Entendiendo-KMS#22-umbrales-de-activaci%C3%B3n-kms)  
     [2.3. Caché del conteo de activación](https://github.com/rafaeljimenez85/kmsServer/wiki/2.-Entendiendo-KMS#23-cach%C3%A9-del-conteo-de-activaci%C3%B3n)  
