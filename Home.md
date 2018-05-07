@@ -1,5 +1,7 @@
 Welcome to the Wiki of installation and configuration of KMS-Server!
 
+Wiki\` nstructions
+
 ## Index
 
 [1. Introducción](https://github.com/rafaeljimenez85/kmsServer/wiki/1.-Introducci%C3%B3n#1-introduction-eng)  
