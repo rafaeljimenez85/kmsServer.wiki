@@ -15,9 +15,9 @@ Welcome to the Wiki of installation and configuration of KMS-Server!
     [2.9. Upgrading Existing KMS Hosts](https://github.com/rafaeljimenez85/kmsServer/wiki/2.-Entendiendo-KMS#29-upgrading-existing-kms-hosts)  
     [2.10. Planning KMS Clients](https://github.com/rafaeljimenez85/kmsServer/wiki/2.-Entendiendo-KMS#210-planning-kms-clients)  
     [2.11. Activating as a Standard User](https://github.com/rafaeljimenez85/kmsServer/wiki/2.-Entendiendo-KMS#211-activating-as-a-standard-user)  
-[3. Instalación de Servidor KMS](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS)
-[4. Validar licencias de windows contra el servidor KMS](https://github.com/rafaeljimenez85/kmsServer/wiki/4.-Validar-licencias-de-windows-contra-el-servidor-KMS)
-[5. Licencias por volumen para Servidores KMS](https://github.com/rafaeljimenez85/kmsServer/wiki/5.-Licencias-por-volumen-para-Servidores-KMS)
+[3. Instalación de Servidor KMS](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS)  
+[4. Validar licencias de windows contra el servidor KMS](https://github.com/rafaeljimenez85/kmsServer/wiki/4.-Validar-licencias-de-windows-contra-el-servidor-KMS)  
+[5. Licencias por volumen para Servidores KMS](https://github.com/rafaeljimenez85/kmsServer/wiki/5.-Licencias-por-volumen-para-Servidores-KMS)  
 
 ***
 Bienvenido a la Wiki de instalacion y configuracion de KMS-Server!
@@ -38,7 +38,7 @@ Bienvenido a la Wiki de instalacion y configuracion de KMS-Server!
     [2.9. Actualización de hosts KMS existentes](https://github.com/rafaeljimenez85/kmsServer/wiki/2.-Entendiendo-KMS#29-actualizaci%C3%B3n-de-hosts-kms-existentes)  
     [2.10. Planeación de clientes KMS](https://github.com/rafaeljimenez85/kmsServer/wiki/2.-Entendiendo-KMS#210-planeaci%C3%B3n-de-clientes-kms)  
     [2.11. Activar como usuario estándar](https://github.com/rafaeljimenez85/kmsServer/wiki/2.-Entendiendo-KMS#211-activar-como-usuario-est%C3%A1ndar)  
-[3. Instalación de Servidor KMS](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS)
-[3. Instalación de Servidor KMS](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS)
-[4. Validar licencias de windows contra el servidor KMS](https://github.com/rafaeljimenez85/kmsServer/wiki/4.-Validar-licencias-de-windows-contra-el-servidor-KMS)
-[5. Licencias por volumen para Servidores KMS](https://github.com/rafaeljimenez85/kmsServer/wiki/5.-Licencias-por-volumen-para-Servidores-KMS)
+[3. Instalación de Servidor KMS](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS)  
+[3. Instalación de Servidor KMS](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS)  
+[4. Validar licencias de windows contra el servidor KMS](https://github.com/rafaeljimenez85/kmsServer/wiki/4.-Validar-licencias-de-windows-contra-el-servidor-KMS)  
+[5. Licencias por volumen para Servidores KMS](https://github.com/rafaeljimenez85/kmsServer/wiki/5.-Licencias-por-volumen-para-Servidores-KMS)  
