@@ -4,7 +4,7 @@ Welcome to the Wiki of installation and configuration of KMS-Server!
 
 [1. Introducción](https://github.com/rafaeljimenez85/kmsServer/wiki/1.-Introducci%C3%B3n#1-introduction-eng)  
 [2. Understanding KMS](https://github.com/rafaeljimenez85/kmsServer/wiki/2.-Entendiendo-KMS)  
-        [2.1. Minimum Computer Requirements](https://github.com/rafaeljimenez85/kmsServer/wiki/2.-Entendiendo-KMS#21-minimum-computer-requirements)  
+    [2.1. Minimum Computer Requirements](https://github.com/rafaeljimenez85/kmsServer/wiki/2.-Entendiendo-KMS#21-minimum-computer-requirements)  
     [2.2. KMS Activation Thresholds](https://github.com/rafaeljimenez85/kmsServer/wiki/2.-Entendiendo-KMS#22-kms-activation-thresholds)  
     [2.3. Activation Count Cache](https://github.com/rafaeljimenez85/kmsServer/wiki/2.-Entendiendo-KMS#23-activation-count-cache)  
     [2.4. How KMS Works](https://github.com/rafaeljimenez85/kmsServer/wiki/2.-Entendiendo-KMS#24-how-kms-works)  
@@ -15,9 +15,24 @@ Welcome to the Wiki of installation and configuration of KMS-Server!
     [2.9. Upgrading Existing KMS Hosts](https://github.com/rafaeljimenez85/kmsServer/wiki/2.-Entendiendo-KMS#29-upgrading-existing-kms-hosts)  
     [2.10. Planning KMS Clients](https://github.com/rafaeljimenez85/kmsServer/wiki/2.-Entendiendo-KMS#210-planning-kms-clients)  
     [2.11. Activating as a Standard User](https://github.com/rafaeljimenez85/kmsServer/wiki/2.-Entendiendo-KMS#211-activating-as-a-standard-user)  
-[3. Instalación de Servidor KMS](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS)  
-[4. Validar licencias de windows contra el servidor KMS](https://github.com/rafaeljimenez85/kmsServer/wiki/4.-Validar-licencias-de-windows-contra-el-servidor-KMS)  
+
+[3. Installation of KMS Server](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#31-installation-of-kms-server-on-ubuntu-server-1604)  
+    [3.1. Installation of KMS Server on Ubuntu Server 16.04](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#31-installation-of-kms-server-on-ubuntu-server-1604)  
+    	[3.1.1 Laboratory prerequisites](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#311-laboratory-prerequisites)  
+    	[3.1.2 Installing VMware Workstation 14](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#312-installing-vmware-workstation-14)  
+    	[3.1.3. Installing the OS in VMware](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#313-installing-the-os-in-vmware)  
+    	[3.1.4 Post-Installation Steps](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#314-post-installation-steps)  
+    	[3.1.5 KMS server installation steps](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#315-kms-server-installation-steps)  
+    	[3.1.6. Status, stop and start commands](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#316-status-stop-and-start-commands)  
+    	[3.1.7 Video tutorial (Ubuntu 16.04)](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#317-video-tutorial-ubuntu-1604)  
+	[3.2. Installation of the KMS Server emulator on the router with OpenWrt](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#32-installation-of-the-kms-server-emulator-on-the-router-with-openwrt)  
+		[3.2.1 Prerequisites of the Laboratory](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#321-prerequisites-of-the-laboratory)  
+
+
+[4. Validar licencias de windows contra el servidor KMS](https://github.com/rafaeljimenez85/kmsServer/wiki/4.-Validar-licencias-de-windows-contra-el-servidor-KMS) 
+
 [5. Licencias por volumen para Servidores KMS](https://github.com/rafaeljimenez85/kmsServer/wiki/5.-Licencias-por-volumen-para-Servidores-KMS)  
+
 
 ***
 Bienvenido a la Wiki de instalacion y configuracion de KMS-Server!
@@ -26,6 +41,7 @@ Bienvenido a la Wiki de instalacion y configuracion de KMS-Server!
 ## Indice
 
 [1. Introducción](https://github.com/rafaeljimenez85/kmsServer/wiki/1.-Introducci%C3%B3n#1-introducci%C3%B3n-esp)  
+
 [2. Entendiendo KMS](https://github.com/rafaeljimenez85/kmsServer/wiki/2.-Entendiendo-KMS#2-entendiendo-kms)  
     [2.1. Requisitos mínimos del equipo](https://github.com/rafaeljimenez85/kmsServer/wiki/2.-Entendiendo-KMS#21-requisitos-m%C3%ADnimos-del-equipo)  
     [2.2. Umbrales de activación KMS](https://github.com/rafaeljimenez85/kmsServer/wiki/2.-Entendiendo-KMS#22-umbrales-de-activaci%C3%B3n-kms)  
@@ -38,7 +54,21 @@ Bienvenido a la Wiki de instalacion y configuracion de KMS-Server!
     [2.9. Actualización de hosts KMS existentes](https://github.com/rafaeljimenez85/kmsServer/wiki/2.-Entendiendo-KMS#29-actualizaci%C3%B3n-de-hosts-kms-existentes)  
     [2.10. Planeación de clientes KMS](https://github.com/rafaeljimenez85/kmsServer/wiki/2.-Entendiendo-KMS#210-planeaci%C3%B3n-de-clientes-kms)  
     [2.11. Activar como usuario estándar](https://github.com/rafaeljimenez85/kmsServer/wiki/2.-Entendiendo-KMS#211-activar-como-usuario-est%C3%A1ndar)  
+
+[3. Instalación de Servidor KMS](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#31-instalaci%C3%B3n-de-servidor-kms-en-ubuntu-server-1604)  
+    [3.1. Installation of KMS Server on Ubuntu Server 16.04](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#31-instalaci%C3%B3n-de-servidor-kms-en-ubuntu-server-1604)  
+    	[3.1.1 Prerrequisitos del Laboratorio](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#311-prerrequisitos-del-laboratorio)  
+    	[3.1.2 Instalación de VMware Workstation 14](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#312-instalaci%C3%B3n-de-vmware-workstation-14)  
+    	[3.1.3. Instalacion del SO en VMware](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#313-instalacion-del-so-en-vmware)  
+    	[3.1.4 Pasos Post-Instalación](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#314-pasos-post-instalaci%C3%B3n)  
+    	[3.1.5 Pasos de instalación del servidor KMS](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#315-pasos-de-instalaci%C3%B3n-del-servidor-kms)  
+    	[3.1.6. Comandos de status, parada y arranque](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#316-comandos-de-status-parada-y-arranque)  
+    	[3.1.7 Video tutorial (Ubuntu 16.04)](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#317-video-tutorial-ubuntu-1604-1)  
+	[3.2. Instalacion del emulador de Servidor KMS en roouter con OpenWrt](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#32-instalacion-del-emulador-de-servidor-kms-en-roouter-con-openwrt)  
+		[3.2.1 Prerrequisitos del Laboratorio](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#321-prerrequisitos-del-laboratorio)  
+
 [3. Instalación de Servidor KMS](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS)  
-[3. Instalación de Servidor KMS](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS)  
+
 [4. Validar licencias de windows contra el servidor KMS](https://github.com/rafaeljimenez85/kmsServer/wiki/4.-Validar-licencias-de-windows-contra-el-servidor-KMS)  
+
 [5. Licencias por volumen para Servidores KMS](https://github.com/rafaeljimenez85/kmsServer/wiki/5.-Licencias-por-volumen-para-Servidores-KMS)  
