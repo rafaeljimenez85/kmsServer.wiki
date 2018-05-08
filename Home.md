@@ -26,8 +26,18 @@ Welcome to the Wiki of installation and configuration of KMS-Server!
     	3.1.7 Video tutorial (Ubuntu 16.04) [here](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#317-video-tutorial-ubuntu-1604)  
 	3.2. Installation of the KMS Server emulator on the router with OpenWrt [here](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#32-installation-of-the-kms-server-emulator-on-the-router-with-openwrt)  
 		3.2.1 Prerequisites of the Laboratory [here](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#321-prerequisites-of-the-laboratory)  
-4. Validar licencias de windows contra el servidor KMS [here](https://github.com/rafaeljimenez85/kmsServer/wiki/4.-Validar-licencias-de-windows-contra-el-servidor-KMS) 
-5. Licencias por volumen para Servidores KMS [here](https://github.com/rafaeljimenez85/kmsServer/wiki/5.-Licencias-por-volumen-para-Servidores-KMS)  
+4. Validate windows licenses against the KMS server [here](https://github.com/rafaeljimenez85/kmsServer/wiki/4.-Validar-licencias-de-windows-contra-el-servidor-KMS/_edit#4-validate-windows-licenses-against-the-kms-server)  
+	4.1 Configuration and activation commands [here](https://github.com/rafaeljimenez85/kmsServer/wiki/4.-Validar-licencias-de-windows-contra-el-servidor-KMS/_edit#41-configuration-and-activation-commands)  
+	4.2 Video Tutorial [here](https://github.com/rafaeljimenez85/kmsServer/wiki/4.-Validar-licencias-de-windows-contra-el-servidor-KMS/_edit#42-video-tutorial)  
+5. Volume Licenses for KMS Servers [here](https://github.com/rafaeljimenez85/kmsServer/wiki/5.-Licencias-por-volumen-para-Servidores-KMS#5-volume-licenses-for-kms-servers)  
+	5.1. Windows Server 2016 [here](https://github.com/rafaeljimenez85/kmsServer/wiki/5.-Licencias-por-volumen-para-Servidores-KMS#51-windows-server-2016)
+	5.2. Windows 10, version 1709 [here](https://github.com/rafaeljimenez85/kmsServer/wiki/5.-Licencias-por-volumen-para-Servidores-KMS#52-windows-10-version-1709)  
+	5.3. Windows 10 [here](https://github.com/rafaeljimenez85/kmsServer/wiki/5.-Licencias-por-volumen-para-Servidores-KMS#53-windows-10)  
+	5.4. Windows Server 2012 R2 and Windows 8.1 [here](https://github.com/rafaeljimenez85/kmsServer/wiki/5.-Licencias-por-volumen-para-Servidores-KMS#54-windows-server-2012-r2-and-windows-81)  
+	5.5. Windows Server 2012 and Windows 8 [here](https://github.com/rafaeljimenez85/kmsServer/wiki/5.-Licencias-por-volumen-para-Servidores-KMS#55-windows-server-2012-and-windows-8)  
+	5.6. Windows Vista and Windows Server 2008 [here](https://github.com/rafaeljimenez85/kmsServer/wiki/5.-Licencias-por-volumen-para-Servidores-KMS#56-windows-vista-and-windows-server-2008)  
+
+
 
 
 ***
@@ -61,5 +71,13 @@ Bienvenido a la Wiki de instalacion y configuracion de KMS-Server!
 	3.2. Instalacion del emulador de Servidor KMS en roouter con OpenWrt [aqui](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#32-instalacion-del-emulador-de-servidor-kms-en-roouter-con-openwrt)  
 		3.2.1 Prerrequisitos del Laboratorio [aqui](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#321-prerrequisitos-del-laboratorio)  
 3. Instalación de Servidor KMS [aqui](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS)  
-4. Validar licencias de windows contra el servidor KMS [aqui](https://github.com/rafaeljimenez85/kmsServer/wiki/4.-Validar-licencias-de-windows-contra-el-servidor-KMS)  
-5. Licencias por volumen para Servidores KMS [aqui](https://github.com/rafaeljimenez85/kmsServer/wiki/5.-Licencias-por-volumen-para-Servidores-KMS)  
+4. Validar licencias de windows contra el servidor KMS [aqui](https://github.com/rafaeljimenez85/kmsServer/wiki/4.-Validar-licencias-de-windows-contra-el-servidor-KMS/_edit#4-validar-licencias-de-windows-contra-el-servidor-kms)  
+	4.1 Comandos de configuración y activación [aqui](https://github.com/rafaeljimenez85/kmsServer/wiki/4.-Validar-licencias-de-windows-contra-el-servidor-KMS/_edit#41-comandos-de-configuraci%C3%B3n-y-activaci%C3%B3n)  
+	4.2 Video Tutorial 	[aqui](https://github.com/rafaeljimenez85/kmsServer/wiki/4.-Validar-licencias-de-windows-contra-el-servidor-KMS/_edit#42-video-tutorial-1)
+5. Licencias por volumen para Servidores KMS [aqui](https://github.com/rafaeljimenez85/kmsServer/wiki/5.-Licencias-por-volumen-para-Servidores-KMS#5-licencias-por-volumen-para-servidores-kms)  
+	5.1. Windows Server 2016 [here](https://github.com/rafaeljimenez85/kmsServer/wiki/5.-Licencias-por-volumen-para-Servidores-KMS#51-windows-server-2016-1)
+	5.2. Windows 10, version 1709 [here](https://github.com/rafaeljimenez85/kmsServer/wiki/5.-Licencias-por-volumen-para-Servidores-KMS#52-windows-10-version-1709-1)  
+	5.3. Windows 10 [here](https://github.com/rafaeljimenez85/kmsServer/wiki/5.-Licencias-por-volumen-para-Servidores-KMS#53-windows-10-1)  
+	5.4. Windows Server 2012 R2 and Windows 8.1 [here](https://github.com/rafaeljimenez85/kmsServer/wiki/5.-Licencias-por-volumen-para-Servidores-KMS#54-windows-server-2012-r2-and-windows-81-1)  
+	5.5. Windows Server 2012 and Windows 8 [here](https://github.com/rafaeljimenez85/kmsServer/wiki/5.-Licencias-por-volumen-para-Servidores-KMS#55-windows-server-2012-and-windows-8-1)  
+	5.6. Windows Vista and Windows Server 2008 [here](https://github.com/rafaeljimenez85/kmsServer/wiki/5.-Licencias-por-volumen-para-Servidores-KMS#56-windows-vista-and-windows-server-2008-1)  
