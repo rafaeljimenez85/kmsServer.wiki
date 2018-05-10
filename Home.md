@@ -25,16 +25,16 @@
     	3.1.6. Status, stop and start commands [here](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#316-status-stop-and-start-commands)  
     	3.1.7 Video tutorial (Ubuntu 16.04) [here](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#317-video-tutorial-ubuntu-1604)  
 	3.2. Installation of the KMS Server emulator on the router with OpenWrt [here](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#32-installation-of-the-kms-server-emulator-on-the-router-with-openwrt)  
-		3.2.1 Prerequisites of the Laboratory [here](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#321-prerequisites-of-the-laboratory)
-        3.2.2 Installing VMware Workstation 14 [here](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#322-installing-vmware-workstation-14)
-        3.2.3 Steps Installing OpenWrt in WT3020H [here](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#323-steps-installing-openwrt-in-wt3020h)
-        3.2.4 OpenWrt Post Installation Steps [here](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#324-openwrt-post-installation-steps)
-        3.2.5 Installation of KMS Emulator in OpenWrt [here](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#325-installation-of-kms-emulator-in-openwrt)
-        3.2.6 Configuration files, binaries, scripts and PID [here](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#326-configuration-files-binaries-scripts-and-pid)
-            3.2.6.1 Configuration file [here](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#3261-configuration-file)
-            3.2.6.2 Binaries [here](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#3262-binaries)
-            3.2.6.3 Scripts [here](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#3263-scripts)
-            3.2.6.4 PID [here](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#3264-pid)
+		3.2.1 Prerequisites of the Laboratory [here](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#321-prerequisites-of-the-laboratory)  
+        3.2.2 Installing VMware Workstation 14 [here](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#322-installing-vmware-workstation-14)  
+        3.2.3 Steps Installing OpenWrt in WT3020H [here](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#323-steps-installing-openwrt-in-wt3020h)  
+        3.2.4 OpenWrt Post Installation Steps [here](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#324-openwrt-post-installation-steps)  
+        3.2.5 Installation of KMS Emulator in OpenWrt [here](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#325-installation-of-kms-emulator-in-openwrt)  
+        3.2.6 Configuration files, binaries, scripts and PID [here](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#326-configuration-files-binaries-scripts-and-pid)  
+            3.2.6.1 Configuration file [here](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#3261-configuration-file)  
+            3.2.6.2 Binaries [here](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#3262-binaries)  
+            3.2.6.3 Scripts [here](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#3263-scripts)  
+            3.2.6.4 PID [here](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#3264-pid)  
 4. Validate windows licenses against the KMS server [here](https://github.com/rafaeljimenez85/kmsServer/wiki/4.-Validar-licencias-de-windows-contra-el-servidor-KMS/_edit#4-validate-windows-licenses-against-the-kms-server)  
 	4.1 Configuration and activation commands [here](https://github.com/rafaeljimenez85/kmsServer/wiki/4.-Validar-licencias-de-windows-contra-el-servidor-KMS/_edit#41-configuration-and-activation-commands)  
 	4.2 Video Tutorial [here](https://github.com/rafaeljimenez85/kmsServer/wiki/4.-Validar-licencias-de-windows-contra-el-servidor-KMS/_edit#42-video-tutorial)  
@@ -50,9 +50,7 @@
 
 
 ***
-
-
-#### Bienvenido a la Wiki de instalacion y configuracion de KMS-Server!
+####Bienvenido a la Wiki de instalacion y configuracion de KMS-Server!
 
 
 ## Indice
@@ -81,15 +79,15 @@
     	3.1.7 Video tutorial (Ubuntu 16.04) [aqui](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#317-video-tutorial-ubuntu-1604-1)  
 	3.2. Instalacion del emulador de Servidor KMS en roouter con OpenWrt [aqui](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#32-instalacion-del-emulador-de-servidor-kms-en-roouter-con-openwrt)  
 		3.2.1 Prerrequisitos del Laboratorio [aqui](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#321-prerrequisitos-del-laboratorio)  
-        3.2.2 Instalación de VMware Workstation 14 [aqui](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#322-instalaci%C3%B3n-de-vmware-workstation-14)
-        3.2.3 Pasos Instalación de OpenWrt en WT3020H [aqui](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#323-pasos-instalaci%C3%B3n-de-openwrt-en-wt3020h)
-        3.2.4 Pasos de Post Instalación de OpenWrt [aqui](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#324-pasos-de-post-instalaci%C3%B3n-de-openwrt)
-        3.2.5 Instalación de Emulador de KMS en OpenWrt [aqui](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#325-instalaci%C3%B3n-de-emulador-de-kms-en-openwrt)
-        3.2.6 Ficheros de configuración, binarios, scripts y PID [aqui](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#326-ficheros-de-configuraci%C3%B3n-binarios-scripts-y-pid)
-            3.2.6.1 Fichero de configuración [aqui](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#3262-binarios)
-            3.2.6.2 Binarios [aqui](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#3263-scripts-1)
-            3.2.6.3 Scripts [aqui](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#3263-scripts-1)
-            3.2.6.4 PID [aqui](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#3264-pid-1)
+        3.2.2 Instalación de VMware Workstation 14 [aqui](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#322-instalaci%C3%B3n-de-vmware-workstation-14)  
+        3.2.3 Pasos Instalación de OpenWrt en WT3020H [aqui](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#323-pasos-instalaci%C3%B3n-de-openwrt-en-wt3020h)  
+        3.2.4 Pasos de Post Instalación de OpenWrt [aqui](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#324-pasos-de-post-instalaci%C3%B3n-de-openwrt)  
+        3.2.5 Instalación de Emulador de KMS en OpenWrt [aqui](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#325-instalaci%C3%B3n-de-emulador-de-kms-en-openwrt)  
+        3.2.6 Ficheros de configuración, binarios, scripts y PID [aqui](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#326-ficheros-de-configuraci%C3%B3n-binarios-scripts-y-pid)  
+            3.2.6.1 Fichero de configuración [aqui](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#3262-binarios)  
+            3.2.6.2 Binarios [aqui](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#3263-scripts-1)  
+            3.2.6.3 Scripts [aqui](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#3263-scripts-1)  
+            3.2.6.4 PID [aqui](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS#3264-pid-1)  
 3. Instalación de Servidor KMS [aqui](https://github.com/rafaeljimenez85/kmsServer/wiki/3.-Instalaci%C3%B3n-de-Servidor-KMS)  
 4. Validar licencias de windows contra el servidor KMS [aqui](https://github.com/rafaeljimenez85/kmsServer/wiki/4.-Validar-licencias-de-windows-contra-el-servidor-KMS/_edit#4-validar-licencias-de-windows-contra-el-servidor-kms)  
 	4.1 Comandos de configuración y activación [aqui](https://github.com/rafaeljimenez85/kmsServer/wiki/4.-Validar-licencias-de-windows-contra-el-servidor-KMS/_edit#41-comandos-de-configuraci%C3%B3n-y-activaci%C3%B3n)  
